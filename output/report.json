@@ -1,0 +1,262 @@
+{
+  "appName": "System Intelligence Reporter Pro",
+  "appVersion": "1.0.0",
+  "timestamp": "2026-06-21 16:39:11",
+  "isoTimestamp": "2026-06-21T11:09:11.996Z",
+  "os": {
+    "hostname": "Dollys-MacBook-Air.local",
+    "platform": "darwin",
+    "operatingSystemName": "macOS",
+    "operatingSystemVersion": "Darwin Kernel Version 25.5.0: Mon Apr 27 20:38:00 PDT 2026; root:xnu-12377.121.6~2/RELEASE_ARM64_T8103",
+    "kernelRelease": "25.5.0",
+    "osType": "Darwin",
+    "isPlatformSupported": true,
+    "homeDirectory": "/Users/dolly",
+    "tempDirectory": "/var/folders/nk/9trt4t35269dmcn3l73lj1vh0000gn/T",
+    "endianness": "LE",
+    "uptimeSeconds": 2966
+  },
+  "cpu": {
+    "architecture": "arm64",
+    "model": "Apple M1",
+    "coreCount": 8,
+    "speedMhz": 2400,
+    "speedGhz": 2.4,
+    "estimatedCurrentLoadPercent": 12.14,
+    "loadAverage1_5_15min": [
+      1.53,
+      1.92,
+      2.29
+    ],
+    "isMultiCore": true
+  },
+  "memory": {
+    "totalBytes": 8589934592,
+    "totalReadable": "8.00 GB",
+    "freeBytes": 86523904,
+    "freeReadable": "0.08 GB",
+    "usedBytes": 8503410688,
+    "usedReadable": "7.92 GB",
+    "usagePercent": 98.99,
+    "freePercent": 1.01,
+    "process": {
+      "rssBytes": 47251456,
+      "rssReadable": "45.06 MB",
+      "heapTotalBytes": 5292032,
+      "heapTotalReadable": "5.05 MB",
+      "heapUsedBytes": 4456328,
+      "heapUsedReadable": "4.25 MB",
+      "externalBytes": 1427965,
+      "externalReadable": "1.36 MB"
+    }
+  },
+  "network": {
+    "totalInterfaceCount": 8,
+    "activeInterfaceCount": 7,
+    "interfaces": [
+      {
+        "name": "lo0",
+        "addresses": [
+          {
+            "address": "127.0.0.1",
+            "family": "IPv4",
+            "internal": true,
+            "mac": "00:00:00:00:00:00",
+            "cidr": "127.0.0.1/8"
+          },
+          {
+            "address": "::1",
+            "family": "IPv6",
+            "internal": true,
+            "mac": "00:00:00:00:00:00",
+            "cidr": "::1/128"
+          },
+          {
+            "address": "fe80::1",
+            "family": "IPv6",
+            "internal": true,
+            "mac": "00:00:00:00:00:00",
+            "cidr": "fe80::1/64"
+          }
+        ],
+        "primaryIPv4": null,
+        "primaryIPv6": null,
+        "isLoopbackOnly": true
+      },
+      {
+        "name": "en0",
+        "addresses": [
+          {
+            "address": "fe80::18ef:bf7c:5e:15e1",
+            "family": "IPv6",
+            "internal": false,
+            "mac": "d2:3f:9b:07:9b:07",
+            "cidr": "fe80::18ef:bf7c:5e:15e1/64"
+          },
+          {
+            "address": "192.168.0.126",
+            "family": "IPv4",
+            "internal": false,
+            "mac": "d2:3f:9b:07:9b:07",
+            "cidr": "192.168.0.126/24"
+          }
+        ],
+        "primaryIPv4": "192.168.0.126",
+        "primaryIPv6": "fe80::18ef:bf7c:5e:15e1",
+        "isLoopbackOnly": false
+      },
+      {
+        "name": "awdl0",
+        "addresses": [
+          {
+            "address": "fe80::9c22:6dff:fe21:5a7",
+            "family": "IPv6",
+            "internal": false,
+            "mac": "9e:22:6d:21:05:a7",
+            "cidr": "fe80::9c22:6dff:fe21:5a7/64"
+          }
+        ],
+        "primaryIPv4": null,
+        "primaryIPv6": "fe80::9c22:6dff:fe21:5a7",
+        "isLoopbackOnly": false
+      },
+      {
+        "name": "llw0",
+        "addresses": [
+          {
+            "address": "fe80::9c22:6dff:fe21:5a7",
+            "family": "IPv6",
+            "internal": false,
+            "mac": "9e:22:6d:21:05:a7",
+            "cidr": "fe80::9c22:6dff:fe21:5a7/64"
+          }
+        ],
+        "primaryIPv4": null,
+        "primaryIPv6": "fe80::9c22:6dff:fe21:5a7",
+        "isLoopbackOnly": false
+      },
+      {
+        "name": "utun0",
+        "addresses": [
+          {
+            "address": "fe80::3d87:536f:1ef7:98b",
+            "family": "IPv6",
+            "internal": false,
+            "mac": "00:00:00:00:00:00",
+            "cidr": "fe80::3d87:536f:1ef7:98b/64"
+          }
+        ],
+        "primaryIPv4": null,
+        "primaryIPv6": "fe80::3d87:536f:1ef7:98b",
+        "isLoopbackOnly": false
+      },
+      {
+        "name": "utun1",
+        "addresses": [
+          {
+            "address": "fe80::80b7:369:5f7e:bd32",
+            "family": "IPv6",
+            "internal": false,
+            "mac": "00:00:00:00:00:00",
+            "cidr": "fe80::80b7:369:5f7e:bd32/64"
+          }
+        ],
+        "primaryIPv4": null,
+        "primaryIPv6": "fe80::80b7:369:5f7e:bd32",
+        "isLoopbackOnly": false
+      },
+      {
+        "name": "utun2",
+        "addresses": [
+          {
+            "address": "fe80::ce81:b1c:bd2c:69e",
+            "family": "IPv6",
+            "internal": false,
+            "mac": "00:00:00:00:00:00",
+            "cidr": "fe80::ce81:b1c:bd2c:69e/64"
+          }
+        ],
+        "primaryIPv4": null,
+        "primaryIPv6": "fe80::ce81:b1c:bd2c:69e",
+        "isLoopbackOnly": false
+      },
+      {
+        "name": "utun3",
+        "addresses": [
+          {
+            "address": "fe80::c810:fda3:a259:4e",
+            "family": "IPv6",
+            "internal": false,
+            "mac": "00:00:00:00:00:00",
+            "cidr": "fe80::c810:fda3:a259:4e/64"
+          }
+        ],
+        "primaryIPv4": null,
+        "primaryIPv6": "fe80::c810:fda3:a259:4e",
+        "isLoopbackOnly": false
+      }
+    ],
+    "hasNetworkConnectivity": true
+  },
+  "environment": {
+    "nodeVersion": "v22.12.0",
+    "nodeVersionMajor": 22,
+    "v8Version": "12.4.254.21-node.21",
+    "processId": 3315,
+    "parentProcessId": 2891,
+    "currentWorkingDirectory": "/Users/dolly/Downloads/project",
+    "username": "dolly",
+    "processUptimeSeconds": 0.102547875,
+    "execPath": "/Users/dolly/.nvm/versions/node/v22.12.0/bin/node",
+    "safeEnvironmentVariables": {
+      "PATH": "/opt/homebrew/bin:/opt/homebrew/sbin:/Users/dolly/.nvm/versions/node/v22.12.0/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin",
+      "LANG": "C.UTF-8",
+      "SHELL": "/bin/zsh",
+      "TERM": "xterm-256color",
+      "HOME": "/Users/dolly",
+      "USER": "dolly",
+      "PWD": "/Users/dolly/Downloads/project",
+      "TMPDIR": "/var/folders/nk/9trt4t35269dmcn3l73lj1vh0000gn/T/"
+    },
+    "safeEnvironmentVariableCount": 8,
+    "totalEnvironmentVariableCount": 42
+  },
+  "health": {
+    "score": 60.58,
+    "maxScore": 100,
+    "status": "Average",
+    "breakdown": {
+      "memory": {
+        "score": 0.58,
+        "maxScore": 40,
+        "passed": false,
+        "detail": "1.01% free (threshold: 70%)"
+      },
+      "cpu": {
+        "score": 30,
+        "maxScore": 30,
+        "passed": true,
+        "detail": "8 cores (threshold: 4)"
+      },
+      "nodeVersion": {
+        "score": 20,
+        "maxScore": 20,
+        "passed": true,
+        "detail": "v22 (threshold: v16)"
+      },
+      "uptime": {
+        "score": 10,
+        "maxScore": 10,
+        "passed": true,
+        "detail": "2966s (threshold: 300s)"
+      }
+    },
+    "recommendations": [
+      "Free memory is below the healthy threshold. Consider closing unused applications or increasing available RAM."
+    ]
+  },
+  "meta": {
+    "generationTimeMs": 22,
+    "outputPath": "output/report.json"
+  }
+}

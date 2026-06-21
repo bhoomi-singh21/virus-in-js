@@ -1,0 +1,32 @@
+{
+  "name": "system-intelligence-reporter-pro",
+  "version": "1.0.0",
+  "description": "A professional, cross-platform Node.js system information dashboard that collects OS, CPU, memory, network, and environment data, computes a system health score, renders a colorful console report, and exports structured JSON — built for educational use with safe, publicly accessible system APIs only.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "report": "node index.js",
+    "test": "node --check index.js && echo 'Syntax check passed.'"
+  },
+  "keywords": [
+    "system-info",
+    "nodejs",
+    "os-module",
+    "system-monitoring",
+    "health-score",
+    "cli-dashboard",
+    "hackathon",
+    "diagnostics"
+  ],
+  "author": "Hackathon Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/example/system-intelligence-reporter-pro.git"
+  }
+}
